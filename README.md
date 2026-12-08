@@ -91,6 +91,5 @@ Passing 20 cases is finite test evidence, not proof for every input. The current
 
 The [full verification run](https://github.com/NSEVEjk0/reprolab/actions/runs/41950253410) passed: evaluator/admission tests, real gVisor execution of all three failing originals and reference repairs, containment/timeout/output probes, and desktop/mobile browser verification. The checked example bundles contain those real reference executions. The separately completed Vultr deployment check includes genuine inference, all 20 cases for its live repair, fresh replay and host preservation. These checks are not a security audit.
 
-See [submission and demo preparation](SUBMISSION.md) for the completed recording, slides, honest product scope and remaining human entry steps.
 
 MIT-licensed app. gVisor and the Python image retain their upstream licenses.
